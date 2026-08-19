@@ -1,0 +1,15 @@
+.DS_Store
+
+# Third-party captures and large/private test media
+*.nam
+*.wav
+*.aif
+*.aiff
+*.mp3
+*.flac
+
+# Whole-device exports and temporary archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz

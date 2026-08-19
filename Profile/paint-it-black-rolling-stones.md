@@ -20,6 +20,10 @@ Sources: [Time Is On Our Side session notes and quotations](https://www.timeison
 - **Cab — +2x12 AC Blue:** Cond 87, on-axis, breakup 0%, gain 0 dB.
 - **AIR Reverb — +Room:** 0.7 seconds, size 49%, mix 14%, color 2679 Hz.
 
+## Tone3000 decision
+
+HeadRush fallback retained. The record's defining timbre is Brian Jones' real sitar, not a captured guitar amplifier. A fixed NAM would make it harder to tune the metallic approximation without recreating the sympathetic strings or buzzing bridge. The editable AC-style amp and cab stay as a neutral bright finishing stage after `Acoust Sim` and `Ring Mod`; they are not presented as the original recording chain.
+
 ## Guitar and validation
 
 Use a bright bridge or middle pickup and pick close to the bridge. Let notes ring into one another to imitate sympathetic resonance. If the pitch becomes clangy or out of tune, reduce Ring Mod mix; if a real electric sitar is available, bypass both Acoust Sim and Ring Mod.

@@ -18,6 +18,10 @@ Sources: [contemporary R.E.M. interview on the song's creation](https://www.inde
 - **DynIII Comp — +Default:** threshold -21.6 dB, attack 4.01 ms, release 50 ms, ratio 4:1, knee 15 dB, gain +2.4 dB.
 - **AIR Reverb — +Room:** 0.7 seconds, size 49%, mix 18%, color 2679 Hz.
 
+## Tone3000 decision
+
+No NAM block. The recorded foundation is steel-string acoustic guitar, so an amp capture would move the sound away from the source. The `Acoust Sim` block addresses the actual limitation—playing the part on an electric guitar—while compression and short room ambience provide the useful finishing controls.
+
 ## Guitar and validation
 
 Use a neck or middle single coil and play the arpeggio evenly. Avoid excessive sustain between chord tones. If the simulator sounds plasticky, lower its Tone control and use less compression rather than adding an amp block.

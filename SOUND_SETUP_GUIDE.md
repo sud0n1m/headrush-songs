@@ -37,7 +37,16 @@ The guitar and the hands are part of the preset. Do not try to correct every mis
 
 ## 3. Choose the amp foundation
 
-There are two main approaches.
+Use a capture-first decision, but do not force a capture merely because one is available:
+
+1. Research the recorded amplifier or at least the documented amp family.
+2. Search Tone3000 by circuit, year, channel, and gain state—not only by artist or song name.
+3. Confirm whether the result is an amp head/DI or an amp-and-cab full rig.
+4. Reject captures with the wrong gain state, unknown cabinet status, poor provenance, or a materially different circuit.
+5. Fall back to a HeadRush model when editability is more useful than a falsely specific capture, or when the defining sound comes from the instrument itself rather than the amplifier.
+6. Record the selected pack, author, exact downloaded model name, head/full-rig status, and fallback reason in the song profile.
+
+There are two implementation approaches.
 
 ### HeadRush amp model
 
@@ -57,7 +66,7 @@ Use Tone3000 when a good capture exists for the exact amplifier or recorded char
 6. In the signal chain, add **Clone -> NAM -> Load NAM**.
 7. Open **Tone 3000** in the model-file picker and choose the downloaded file.
 
-Do not add another amp or cab after a full-rig capture. That would process an already captured amp, cabinet, and microphone chain through a second virtual amp or speaker.
+Do not add another amp or enabled cab after a full-rig capture. That would process an already captured amp, cabinet, and microphone chain through a second virtual amp or speaker. If preserving the rig layout leaves the former cab block in place, bypass it and say so in the profile.
 
 The Flex Prime may sanitize downloaded filenames. For example, separators can become `X` and unsupported punctuation can become underscores. That is normal; leave the resulting supplied filename unchanged.
 

@@ -19,6 +19,10 @@ Sources: [engineer-based Vibrolux research](https://www.mk-guitar.com/2009/01/13
 - **Cab — +1x12 Black Panel Lux:** Cond 87, on-axis, breakup 0%, gain 0 dB.
 - **Spring Reverb — Mn Light:** decay 2.0 seconds, tone 3.2 kHz, mix 30%, mono.
 
+## Tone3000 decision
+
+HeadRush fallback retained. The target is specifically the early brown 6G11 Vibrolux, but the Flex Prime Tone3000 search did not return a credible capture of that circuit. Results were later black-panel Vibroverb/Vibrolux-family models or unrelated substitutes. The editable `64 Black Lux Norm` plus 1x12 cab is less exact on paper, but it is predictable, clean, and easy to trim for Knopfler's attack without pretending a different capture is the documented amp.
+
 ## Guitar and validation
 
 Use Strat position two (bridge plus middle), no pick, and a controlled thumb-and-fingers attack. Notes should pop and then relax; if they remain too sharp, reduce guitar tone before adding more compression.

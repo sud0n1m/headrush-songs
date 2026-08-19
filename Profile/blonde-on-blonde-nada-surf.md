@@ -12,13 +12,17 @@ Sources: [Making of Let Go interview](https://lifeoftherecord.com/nada-surf/), [
 
 ## Flex Prime implementation
 
-`66 AC Hi Boost -> 2x12 AC Blue -> Multi Chorus -> AIR Reverb`
+`NAM: VX TB30 BR Edge0 BAL2 CAB FREE -> [bypassed 2x12 cab] -> Multi Chorus -> AIR Reverb`
 
-- **Amp — +66 AC Hi Boost:** treble and bass 50%, cut 0%, Brilliant and Normal volumes 50%.
-- **Cab — +2x12 AC Blue:** Cond 87, on-axis, breakup 0%, gain 0 dB.
+- **NAM — `VX TB30 BR Edge0 BAL2 CAB FREE`:** 1964 JMI-era AC30 Top Boost Super Twin full-rig capture at edge of breakup; gate, EQ, and Normalize on, input/output 0, EQ flat.
+- **Cab — +2x12 AC Blue:** retained in the saved layout but bypassed because the NAM includes a 2x12 with vintage Alnico Silver speakers and its microphone blend.
 - **Multi Chorus — St 3 Light:** 0.1 Hz, depth 100%, mix 22%, width 100%, three voices.
 - **AIR Reverb — +Room:** 0.7 seconds, size 49%, mix 18%, color 2679 Hz.
 
+## Tone3000 decision
+
+Selected Tone3000 pack **1964 VOX AC30 Top Boost Super Twin - Edge of Breakup - A2** by `amalgamaudio`, tagged `amp-cab`. The capture uses an original-cone Alnico Silver 2x12 with an R121/M160/U87 blend. Song-specific amp evidence remains limited, but Matthew Caws' documented AC30 preference makes this a defensible, touch-sensitive upgrade over the generic HeadRush AC model without claiming it is a forensic reconstruction.
+
 ## Guitar and validation
 
-Use a bright bridge pickup but play gently. The modulation should feel like slow width rather than an obvious chorus. If the part becomes brittle, raise the amp Cut control or roll back guitar tone slightly.
+Use a bright bridge pickup but play gently. The modulation should feel like slow width rather than an obvious chorus. If the part becomes brittle, roll back guitar tone slightly or lower the NAM Treble EQ; the capture itself has no editable Cut control.

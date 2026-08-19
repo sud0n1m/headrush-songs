@@ -12,11 +12,15 @@ Source: [Surf Rider gear and amp overview](https://www.guitarchalk.com/surf-ride
 
 ## Flex Prime implementation
 
-`67 Black Duo -> 2x12 Black Panel Duo -> Spring Reverb`
+`NAM: Showtime 64 + IR OH 417+57 -> [bypassed 2x12 cab] -> Spring Reverb`
 
-- **Amp — +67 Black Duo:** bright enabled; treble, middle, bass, and volume 50%.
-- **Cab — +2x12 Black Panel Duo:** Cond 414, on-axis, breakup 0%, gain 0 dB.
+- **NAM — `Showtime 64 _ IR OH 417_57`:** 1964 Fender Showman full-rig capture; gate, EQ, and Normalize on, input/output 0, EQ flat. The Flex Prime sanitizes `+` to `_` in the displayed filename.
+- **Cab — +2x12 Black Panel Duo:** retained in the saved layout but bypassed because the NAM includes its own cabinet/IR and microphone blend.
 - **Spring Reverb — St Bright Wash:** decay 5.4 seconds, tone 17 kHz, mix 40%, width 80%.
+
+## Tone3000 decision
+
+Selected Tone3000 pack **Fender Showman 64 + IR OH 414+57** by `guilhermefogsnp`, tagged `amp-cab`; the A2 model is named `Showtime 64 + IR OH 417+57`. A 1964 Showman is the correct high-headroom surf family and is a more specific foundation than the former Twin-style HeadRush model. The spring remains a separate block because the classic surf signal depends on prominent outboard-style reverb.
 
 ## Guitar and validation
 

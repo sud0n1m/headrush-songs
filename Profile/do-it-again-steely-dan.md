@@ -20,6 +20,10 @@ Sources: [Denny Dias on the rented electric sitar](https://www.guitarworld.com/a
 - **Cab — +1x12 Black Panel Lux:** Cond 87, on-axis, breakup 0%, gain 0 dB.
 - **AIR Reverb — +Room:** 0.7 seconds, size 49%, mix 23%, color 2679 Hz.
 
+## Tone3000 decision
+
+HeadRush fallback retained. The source is a Coral/Danelectro electric sitar, whose bridge creates the essential buzz. No amp capture can manufacture that physical behavior from a normal guitar, and the original amplifier is not established strongly enough to justify a specific NAM. The editable Deluxe-style model therefore remains a practical, explicitly non-forensic finishing stage for the simulator and ring modulator.
+
 ## Guitar and validation
 
 Use a bridge pickup and pick close to the bridge. Favor precise, almost keyboard-like articulation. If Ring Mod makes the line sound out of tune, reduce Mix before changing frequency; a real electric sitar should bypass the first two blocks.

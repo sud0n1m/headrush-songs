@@ -6,14 +6,7 @@ These are tone profiles, not claims of sample-accurate copies. Guitar, pickups, 
 
 ## Profiles
 
-See [Profile/README.md](Profile/README.md) for the current song list:
-
-- Pink Floyd — “Time” solo
-- The White Stripes — “Seven Nation Army”
-- Green Day — “Brain Stew”
-- Weezer — “Say It Ain't So”
-- Tool — “Pneuma” clean and distortion
-- Pink Floyd — “Comfortably Numb” solo
+See [Profile/README.md](Profile/README.md) for the complete, currently sixteen-song collection. It includes tones associated with Pink Floyd, Khruangbin, Tool, Pearl Jam, Jimi Hendrix, Dire Straits, The Rolling Stones, Foo Fighters, Steely Dan, and others.
 
 The separate [sound setup guide](SOUND_SETUP_GUIDE.md) explains how to research, build, level-match, validate, name, and document future sounds.
 

@@ -14,6 +14,7 @@ See [Profile/README.md](Profile/README.md) for the current song list:
 - Weezer — “Say It Ain't So”
 - Tool — “Pneuma” clean and distortion
 - Pink Floyd — “Comfortably Numb” solo
+- Greta Van Fleet — seven songs, provisional: tuned by measurement, not yet approved by ear
 
 The separate [sound setup guide](SOUND_SETUP_GUIDE.md) explains how to research, build, level-match, validate, name, and document future sounds.
 

@@ -43,6 +43,11 @@ There are two main approaches.
 
 Use **Amp -> Amp (HeadRush)** when you want editable gain, tone-stack, master, and presence controls. Add the appropriate cab or IR if the selected model does not already provide one.
 
+- **Gain is steep.** With a humbucker, the 50W Plexi was nearly clean at 30% and fully saturated at 60%. Start around 35% for the 50W Plexi or 50-55% for the J45, then move in small steps.
+- **Set gain by touch.** Play softly, then hard. For classic rock crunch, the amp should clean up when you play softly or roll back the guitar volume.
+- **If a tone knob ends up near its limit, change the cab or mic instead.** For vintage Marshall tones, `4x12 Green 20W` with Dyn 57 and Dyn 421 blended was a good starting point.
+- **Use the Cab block's own EQ for small fixes:** a 2-3 dB lift near 1.8 kHz adds definition, and a low-pass around 5-5.5 kHz removes fizz (about 7 kHz for clean sounds). If you need much more than that, change the cab or mic.
+
 ### Tone3000 NAM capture
 
 Use Tone3000 when a good capture exists for the exact amplifier or recorded character you need:
@@ -88,7 +93,7 @@ Use light compression to even out clean notes and add sustain. Start around:
 - Release: 50-150 ms
 - Makeup gain: only enough to match the bypassed volume
 
-Too much compression removes picking dynamics and raises noise.
+Too much compression removes picking dynamics and raises noise. Check for hiss between notes, especially with a treble boost later in the chain. Match the volume with the compressor on and off.
 
 ### Wah or filter
 
@@ -97,6 +102,10 @@ For an always-on or “cocked wah” sound, park the wah at a fixed position and
 ### Drive
 
 Place drive before the amp. Use it to create audible breakup, not simply to increase volume. Keep it bypassed for a genuinely clean reference.
+
+The Treble Booster is very strong even with Boost at 30-45%: it thins the lows and flattens the dynamics. Start with Boost at 25% and the block's mix at 50%, then adjust its post gain.
+
+A boost before an amp that is already distorting adds drive more than volume. To lift a solo, add a few dB after the amp, for example with the post gain on a delay block.
 
 ## 6. Add ambience last
 
@@ -130,6 +139,12 @@ Start with 10-20% mix and roughly 1.5-2.5 seconds of decay. Darkening the reverb
 3. Bypass each block individually. If removing a block does not make the result less accurate, remove it.
 4. Compare at performance volume if possible; bass, treble, compression, and ambience change perceptually with level.
 5. Check the output in the actual destination: headphones, FRFR speaker, mixer, recording interface, or a real guitar power amp and cabinet.
+6. Turn on every effect, stop playing, and listen for hiss or hum with the guitar plugged in.
+7. Step through each footswitch, alone and in combination, and check for volume jumps. A boost that sounds level on a distorted amp can be 4-5 dB louder on a clean one.
+8. Play your hardest pick attacks and watch the output meter. Acoustic and clean sounds clip long before they sound loud.
+9. Compare the volume with your other rigs so changing songs does not surprise you.
+
+If there is no sound from the outputs, check **Menu -> Global Settings -> USB Audio**. ReAmp mode turns the physical outputs off; use Live or Off to play.
 
 ## 8. Name and save cleanly
 
